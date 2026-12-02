@@ -1,0 +1,13 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'local.billing.lab'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'local.billing.lab.diagnostics'
+        minSdk 26
+        targetSdk 35
+        versionCode 40
+        versionName '4.0'
+    }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
